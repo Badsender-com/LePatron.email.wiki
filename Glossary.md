@@ -37,7 +37,7 @@ The group admin have access only to the group he was given the access. He can do
 - Create folders
 - Import emails templates
 - Configure FTP access
-- [Configure ESP connectors](/ESP/index.md)
+- [Configure ESP connectors](https://github.com/Badsender-com/LePatron.email/wiki/ESP)
 
 #### User
 

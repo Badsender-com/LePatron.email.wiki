@@ -1,1 +1,1 @@
-[Wiki home](/Home.md)
+[Wiki home](https://github.com/Badsender-com/LePatron.email/wiki/Home)

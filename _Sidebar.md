@@ -1,3 +1,3 @@
-- [Home](/Home.md)
-- [Glossary](/Glossary.md)
-- [ESP Connectors](/ESP/index.md)
+- [Home](https://github.com/Badsender-com/LePatron.email/wiki/Home)
+- [Glossary](https://github.com/Badsender-com/LePatron.email/wiki/Glossary)
+- [ESP Connectors](https://github.com/Badsender-com/LePatron.email/wiki/ESP)
