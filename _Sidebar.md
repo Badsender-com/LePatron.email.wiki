@@ -1,2 +1,3 @@
 - [Home](/Home.md)
+- [Glossary](/Glossary.md)
 - [ESP Connectors](/ESP/index.md)
